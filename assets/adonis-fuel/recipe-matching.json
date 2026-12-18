@@ -1,0 +1,28 @@
+{
+  "feature": "Adonis Fuel recipe ingredient matching and automatic macro recalculation",
+  "basis": "per serving",
+  "screenshots": [
+    {
+      "file": "recipe-scan.svg",
+      "original": "IMG_7843.png",
+      "screen": "New recipe",
+      "estimates": 10,
+      "kcal": 553,
+      "protein_g": 39,
+      "carbs_g": 49,
+      "fat_g": 23
+    },
+    {
+      "file": "recipe-matched.svg",
+      "original": "IMG_7842.png",
+      "screen": "Edit recipe",
+      "estimates": 5,
+      "kcal": 538,
+      "protein_g": 49,
+      "carbs_g": 46,
+      "fat_g": 17,
+      "optimized": true,
+      "original_in_editor_kcal": 533
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://adonisiq.app/ASC_faq.html</loc>
+    <loc>https://adonisiq.app/</loc>
     <lastmod>2026-12-24T10:48:33-06:00</lastmod>
   </url>
   <url>
@@ -11,6 +11,14 @@
   <url>
     <loc>https://adonisiq.app/android/</loc>
     <lastmod>2026-11-29T13:22:43-06:00</lastmod>
+  </url>
+  <url>
+    <loc>https://adonisiq.app/ASC_faq.html</loc>
+    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+  </url>
+  <url>
+    <loc>https://adonisiq.app/blog/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://adonisiq.app/blog/5-signs-fitness-data-not-improving/</loc>
@@ -38,7 +46,7 @@
   </url>
   <url>
     <loc>https://adonisiq.app/blog/are-you-eating-enough-to-build-muscle/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://adonisiq.app/blog/best-ai-fitness-apps-connect-training-sleep-nutrition/</loc>
@@ -62,7 +70,7 @@
   </url>
   <url>
     <loc>https://adonisiq.app/blog/calorie-deficit-not-losing-weight/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://adonisiq.app/blog/can-you-gain-strength-in-calorie-deficit/</loc>
@@ -102,7 +110,7 @@
   </url>
   <url>
     <loc>https://adonisiq.app/blog/how-to-calculate-macros-for-a-recipe/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://adonisiq.app/blog/how-to-stick-to-fitness-goals/</loc>
@@ -110,10 +118,6 @@
   </url>
   <url>
     <loc>https://adonisiq.app/blog/how-to-track-macros-when-eating-out/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
-  </url>
-  <url>
-    <loc>https://adonisiq.app/blog/</loc>
     <lastmod>2026-12-24T10:48:33-06:00</lastmod>
   </url>
   <url>
@@ -157,6 +161,10 @@
     <lastmod>2026-12-24T09:06:07-06:00</lastmod>
   </url>
   <url>
+    <loc>https://adonisiq.app/features/</loc>
+    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+  </url>
+  <url>
     <loc>https://adonisiq.app/features/ai-fitness-coach/</loc>
     <lastmod>2026-12-24T10:48:33-06:00</lastmod>
   </url>
@@ -173,12 +181,8 @@
     <lastmod>2026-12-24T10:48:33-06:00</lastmod>
   </url>
   <url>
-    <loc>https://adonisiq.app/features/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
-  </url>
-  <url>
     <loc>https://adonisiq.app/features/macro-tracker/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://adonisiq.app/features/progressive-overload-tracker/</loc>
@@ -186,14 +190,10 @@
   </url>
   <url>
     <loc>https://adonisiq.app/features/recipe-macro-calculator-app/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://adonisiq.app/features/workout-planner/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
-  </url>
-  <url>
-    <loc>https://adonisiq.app/</loc>
     <lastmod>2026-12-24T10:48:33-06:00</lastmod>
   </url>
   <url>
@@ -210,6 +210,14 @@
   </url>
   <url>
     <loc>https://adonisiq.app/tools/</loc>
-    <lastmod>2026-12-24T10:48:33-06:00</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://adonisiq.app/tools/recipe-macro-calculator/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://adonisiq.app/tools/tdee-calculator/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

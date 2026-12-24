@@ -27,6 +27,8 @@ jobs:
           from urllib.parse import quote
           import subprocess
           from xml.sax.saxutils import escape
+          from html.parser import HTMLParser
+          from urllib.parse import urljoin
 
           BASE = 'https://adonisiq.app'
 
@@ -47,10 +49,34 @@ jobs:
                   raise SystemExit(f'No git modification date for {path}')
               return result
 
+          class PageMeta(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.canonical = None
+                  self.redirect = False
+                  self.noindex = False
+
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'link' and 'canonical' in (a.get('rel') or '').lower().split():
+                      self.canonical = a.get('href')
+                  if tag == 'meta':
+                      if (a.get('http-equiv') or '').lower() == 'refresh':
+                          self.redirect = True
+                      if (a.get('name') or '').lower() in ('robots', 'googlebot') and 'noindex' in (a.get('content') or '').lower():
+                          self.noindex = True
+
           pages = sorted(Path('.').rglob('*.html'))
           rows = []
           for page in pages:
-              rows.append((url_for(page), lastmod(page)))
+              url = url_for(page)
+              meta = PageMeta()
+              meta.feed(page.read_text(encoding='utf-8'))
+              if meta.redirect or meta.noindex:
+                  continue
+              if meta.canonical and urljoin(url, meta.canonical) != url:
+                  continue
+              rows.append((url, lastmod(page)))
 
           out = ['<?xml version="1.0" encoding="UTF-8"?>',
                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

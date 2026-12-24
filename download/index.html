@@ -90,11 +90,11 @@ h1{font-size:clamp(42px,8vw,66px);line-height:1;letter-spacing:-.05em;margin:12p
   if (isIOS) {
     status.textContent = "Opening AdonisIQ in the App Store…";
     fallback.classList.remove("hidden");
-    setTimeout(function(){ window.location.replace(APP_STORE); }, 350);
+    setTimeout(function(){ document.dispatchEvent(new CustomEvent('adonisiq:store-redirect', {detail:{platform:'ios'}})); window.location.replace(APP_STORE); }, 350);
   } else if (isAndroid) {
     status.textContent = "Opening AdonisIQ on Google Play…";
     fallback.classList.remove("hidden");
-    setTimeout(function(){ window.location.replace(ANDROID); }, 350);
+    setTimeout(function(){ document.dispatchEvent(new CustomEvent('adonisiq:store-redirect', {detail:{platform:'android'}})); window.location.replace(ANDROID); }, 350);
   } else {
     showFallback("Choose your device:");
   }
